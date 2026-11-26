@@ -1553,7 +1553,7 @@ var orb=$("#orb"),dot=$("#dot"),pName=$("#phaseName"),pCount=$("#phaseCount"),ph
 var bt={el:0,run:false,last:0,raf:0};
 function metaIdle(){$("#breathMeta").innerHTML='الدورة <span class="num" id="cyc">0</span> من <span class="num">'+CYCLES+'</span> · الوقت <span class="num" id="elapsed">0:00</span> من <span class="num">'+fmt(TOTAL)+'</span>'}
 function drawBreath(t){
-  var done=t>=TOTAL; if(done)t=TOTAL-0.0001;
+  t=Math.max(0,+t||0); var done=t>=TOTAL; if(done)t=TOTAL-0.0001;
   var inCycle=t%(SEG*4), p=Math.floor(inCycle/SEG), f=(inCycle%SEG)/SEG, ph=PH[p];
   var ease=f<.5?2*f*f:1-Math.pow(-2*f+2,2)/2;
   orb.style.transform="scale("+(ph.s[0]+(ph.s[1]-ph.s[0])*ease)+")";
@@ -1569,7 +1569,8 @@ function drawBreath(t){
   if(el)el.textContent=fmt(Math.min(bt.el,TOTAL));
 }
 function tick(now){
-  if(!bt.run)return; bt.el+=(now-bt.last)/1000; bt.last=now;
+  if(!bt.run)return; /* rAF timestamps can be slightly earlier than the click time on phones: never let time run backwards */
+  var dt=(now-bt.last)/1000; if(!(dt>0)||dt>1)dt=dt>1?0.05:0; bt.el+=dt; bt.last=Math.max(bt.last,now);
   if(bt.el>=TOTAL){bt.el=TOTAL;bt.run=false;drawBreath(TOTAL);$("#bStart").textContent="أعِد التمرين";$("#bStart").disabled=false;$("#bPause").disabled=true;$("#breathMeta").textContent="انتهى التمرين. لاحظ نبضك الآن.";return}
   drawBreath(bt.el); bt.raf=requestAnimationFrame(tick);
 }

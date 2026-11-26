@@ -894,6 +894,20 @@ body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hero-shade{background:linear-gradient(180deg,rgba(9,15,17,.62) 0%,rgba(9,15,17,.42) 45%,rgba(9,15,17,.72) 75%,var(--bg) 100%)}}
 @media(min-width:700px){:root[data-theme="dark"] .hero-shade{background:linear-gradient(180deg,transparent 60%,var(--bg) 100%),linear-gradient(270deg,rgba(9,15,17,.85) 0%,rgba(9,15,17,.45) 50%,rgba(9,15,17,.15) 100%)}}
 @media(min-width:700px) and (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hero-shade{background:linear-gradient(180deg,transparent 60%,var(--bg) 100%),linear-gradient(270deg,rgba(9,15,17,.85) 0%,rgba(9,15,17,.45) 50%,rgba(9,15,17,.15) 100%)}}
+
+/* بطاقات قسم الوعي — تصميم 2026-11-26 */
+:root{--wc1:#8c2f42;--wc2:#2f5b86;--wc3:#2f7a5f;--wc4:#b8741a;--wc5:#4a5560;--wc-text:#4b5563;--wc-shadow:0 1px 2px rgba(16,24,40,.04),0 6px 18px rgba(16,24,40,.06)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--wc1:#e7a0ae;--wc2:#a9c8ea;--wc3:#93cdb9;--wc4:#f0c27a;--wc5:#b8c0c8;--wc-text:#c3cbd3;--wc-shadow:0 1px 2px rgba(0,0,0,.25),0 6px 18px rgba(0,0,0,.22)}}
+:root[data-theme="dark"]{--wc1:#e7a0ae;--wc2:#a9c8ea;--wc3:#93cdb9;--wc4:#f0c27a;--wc5:#b8c0c8;--wc-text:#c3cbd3;--wc-shadow:0 1px 2px rgba(0,0,0,.25),0 6px 18px rgba(0,0,0,.22)}
+.why-grid{gap:.9rem}
+.why-grid .wc{direction:rtl;text-align:right;grid-template-columns:44px 1fr;grid-template-areas:"ic ttl" "txt txt";column-gap:.75rem;row-gap:.6rem;align-items:center;padding:1.15rem 1.25rem 1.2rem 1.15rem;margin:0;border:1px solid var(--line);border-radius:18px;box-shadow:var(--wc-shadow);overflow:hidden}
+.why-grid .wc::before{content:"";position:absolute;right:0;top:0;bottom:0;width:4px;border-radius:0 18px 18px 0;background:linear-gradient(180deg,var(--c),color-mix(in srgb,var(--c) 45%,transparent))}
+.why-grid .wc>div{display:contents}
+.why-grid .wc .n{grid-area:ic;width:44px;height:44px;border-radius:13px;background:color-mix(in srgb,var(--c) 12%,transparent);color:var(--c)}
+.why-grid .wc .n svg{width:24px;height:24px;stroke-width:1.8}
+.why-grid .wc h3{grid-area:ttl;margin:0;font-size:1.06rem;font-weight:800;line-height:1.5;color:var(--navy-ink);text-align:right}
+.why-grid .wc p{grid-area:txt;margin:0;font-size:.96rem;line-height:1.9;color:var(--wc-text);text-align:right}
+.why-grid .wc.w1{--c:var(--wc1)}.why-grid .wc.w2{--c:var(--wc2)}.why-grid .wc.w3{--c:var(--wc3)}.why-grid .wc.w4{--c:var(--wc4)}.why-grid .wc.w5{--c:var(--wc5)}
 </style>
 </head>
 <body>
@@ -963,7 +977,7 @@ body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
     </div>
     <div class="why-grid">
       <div class="wc w1"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span><div><h3>التوتر المُهمَل لا يبقى صغيراً</h3><p>إذا تُرك التوتر دون تعامل، فقد يؤثر في سلوكك، وفي صحتك الجسدية والنفسية، وفي نجاحك الدراسي، وحتى في علاقتك بأصدقائك.</p></div></div>
-      <div class="wc w2"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2A2.5 2.5 0 0 0 7 4.5v0A2.5 2.5 0 0 0 4.5 7 2.5 2.5 0 0 0 3 11.5 3 3 0 0 0 6 17a3 3 0 0 0 6 0V4.5A2.5 2.5 0 0 0 9.5 2z"/><path d="M14.5 2A2.5 2.5 0 0 1 17 4.5 2.5 2.5 0 0 1 19.5 7a2.5 2.5 0 0 1 1.5 4.5A3 3 0 0 1 18 17a3 3 0 0 1-6 0"/></svg></span><div><h3>الوعي جزء من المذاكرة</h3><p>يوصي باحثون في علم التعلّم بأن يعرف الطلاب أثر التوتر في الذاكرة؛ ليدركوا قوته، ويتعلّموا طرقاً فعّالة للتعامل معه.</p></div></div>
+      <div class="wc w2"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M17.599 6.5a3 3 0 0 0 .399-1.375"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M19.938 10.5a4 4 0 0 1 .585.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M19.967 17.484A4 4 0 0 1 18 18"/><path d="M12 5v13"/></svg></span><div><h3>الوعي جزء من المذاكرة</h3><p>يوصي باحثون في علم التعلّم بأن يعرف الطلاب أثر التوتر في الذاكرة؛ ليدركوا قوته، ويتعلّموا طرقاً فعّالة للتعامل معه.</p></div></div>
       <div class="wc w3"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span><div><h3>من يعرف الإشارة يطلب المساعدة مبكراً</h3><p>صعوبة التعرّف على الأعراض من أهم ما يؤخّر الشباب عن طلب المساعدة؛ لذلك يبدأ الحل بالمعرفة.</p></div></div>
       <div class="wc w4"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div><h3>نظرتك إلى التوتر تغيّر النتيجة</h3><p>في دراسة على طلاب داخل الصف، تحسّن أداء من تعلّموا أن يروا توترهم طاقةً تساعدهم، وقلّ قلقهم من الامتحان؛ لأنهم شعروا أنهم قادرون على المواجهة.</p></div></div>
       <div class="wc w5"><span class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><h3>الكتمان ليس أفضل حل</h3><p>إعادة التفكير في الموقف ورؤيته من زاوية أخرى أنفع غالباً من كبت المشاعر وإخفائها.</p></div></div>

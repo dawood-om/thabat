@@ -7,7 +7,7 @@
 <title>ثبات | ضغط الثاني عشر</title>
 <script>(function(){var d=document.documentElement;d.lang="ar";d.dir="rtl";try{var t=localStorage.getItem("jahiz_theme");if(t==="light"||t==="dark")d.setAttribute("data-theme",t)}catch(e){}})();</script>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="ثبات: أداة عملية للتعامل مع ضغط الصف الثاني عشر، أعدّها الطالب عزان المجرفي لزملائه، مبنية على مصادر علمية موثّقة.">
+<meta name="description" content="ثبات: أداة عملية للتعامل مع ضغط الصف الثاني عشر، مبنية على مصادر علمية موثّقة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
@@ -814,7 +814,7 @@ body.lq-lock{overflow:hidden}
       <button type="button" class="theme-btn" id="themeBtn" aria-label="تبديل الوضع"><svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg><span id="themeLbl">الوضع الليلي</span></button>
     </div>
     <h1 class="in-1">ثبات</h1>
-    <p class="sub in-2">ثبات — أداة عملية للتعامل مع ضغط الثاني عشر <span class="by">| من إعداد الطالب عزان المجرفي لزملائه</span></p>
+    <p class="sub in-2">ثبات — أداة عملية للتعامل مع ضغط الثاني عشر</p>
     <div class="cta-row in-4">
       <a class="btn btn-go" href="#quiz">ابدأ فحص الجاهزية</a>
       <a class="btn btn-ghost" href="#tool-breath">خُذ نفَساً أولاً</a>
@@ -1665,7 +1665,7 @@ var EMERG="طوارئ الشرطة: 9999 · الدفاع المدني والإس
 function cardText(){
   var steps=chosen.map(function(k,i){return (i+1)+". "+stepText(k)});
   var name=$("#cName").value.trim(),who=$("#cWho").value.trim();
-  return ["بطاقة الطوارئ وقت الضغط"+(name?" | "+name:""),"حين يشتد الضغط، أفعل ما يلي:"].concat(steps).concat(who?["شخص الدعم: "+who]:[]).concat([MANTRA,EMERG,"ثبات — أداة عملية للتعامل مع ضغط الثاني عشر | من إعداد الطالب عزان المجرفي"]).join("\n");
+  return ["بطاقة الطوارئ وقت الضغط"+(name?" | "+name:""),"حين يشتد الضغط، أفعل ما يلي:"].concat(steps).concat(who?["شخص الدعم: "+who]:[]).concat([MANTRA,EMERG,"ثبات — أداة عملية للتعامل مع ضغط الثاني عشر"]).join("\n");
 }
 $("#copyCard").onclick=function(){copyText(cardText(),this,"البطاقة",$("#copyFallback"))};
 function wrapLines(ctx,text,maxW){var words=text.split(" "),lines=[],cur="";words.forEach(function(w){var t=cur?cur+" "+w:w;if(ctx.measureText(t).width>maxW&&cur){lines.push(cur);cur=w}else cur=t});if(cur)lines.push(cur);return lines}

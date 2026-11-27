@@ -925,6 +925,15 @@ body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
 .calm-path h5{font-size:.98rem;margin:0 0 .5rem;color:var(--navy-ink)}
 .calm-path ol{margin:0;padding-inline-start:1.2rem;display:grid;gap:.45rem;font-size:.93rem;line-height:1.8;color:var(--ink)}
 .calm-path b{color:var(--navy-ink)}
+
+/* بطاقة النوم والشريط العلوي — 2026-11-27 */
+.sleep-hours{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:1rem}
+.sleep-hours div{border-radius:16px;padding:.85rem .9rem;background:color-mix(in srgb,var(--mist-ink) 10%,var(--surface));border:1px solid var(--line);display:grid;gap:.15rem;text-align:center}
+.sleep-hours b{font-size:1.7rem;line-height:1.2;color:var(--mist-ink);font-family:var(--f-display)}
+.sleep-hours span{font-size:.85rem;color:var(--muted);line-height:1.5}
+.chips{position:fixed!important;top:env(safe-area-inset-top,0px);left:0;right:0;transition:transform .3s ease,opacity .3s ease,visibility 0s linear 0s}
+.chips.menu-on{transform:translateY(calc(-100% - 4px))!important;opacity:0;visibility:hidden;pointer-events:none;transition:transform .3s ease,opacity .3s ease,visibility 0s linear .3s}
+html.calm .chips,html.calm .chips.menu-on{transition:none}
 </style>
 </head>
 <body>
@@ -1140,6 +1149,32 @@ body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
           </div>
         </div>
       </details>
+
+      <details class="card" id="topic-sleep">
+        <summary><span class="tno">4</span><h3>النوم: جزء من المذاكرة لا وقت ضائع<small>كم ساعة تحتاج؟ وما الذي يسرق نومك أيام الامتحانات؟</small></h3></summary>
+        <div class="card-body">
+          <div class="sleep-hours" aria-label="ساعات النوم الموصى بها">
+            <div><b>8–10</b><span>ساعات لمن بين 14 و17 سنة</span></div>
+            <div><b>7–9</b><span>ساعات لمن بلغ 18 سنة فأكثر</span></div>
+          </div>
+          <p>كثيرون يقتطعون من النوم أيام الامتحانات ليكسبوا ساعات مذاكرة إضافية. لكنّ النوم هو ما يُبقي جسمك وذهنك قادرين على الاستمرار، والتوصيات واضحة في عدد الساعات التي يحتاجها عمرك.</p>
+          <h4>التوتر والنوم: إشارة تستحق الانتباه</h4>
+          <ul>
+            <li><b>صعوبة النوم أو النوم أكثر من المعتاد</b> من العلامات التي قد تظهر على المراهق المتوتر، وغالباً تأتي معها العصبية أو الإرهاق أو قلة الطاقة.</li>
+            <li>إذا لاحظت ذلك في نفسك، فافتح <a href="#tools">صندوق المهارات</a> وجرّب أداة تهدّئ بها ضغط اليوم.</li>
+          </ul>
+          <h4>الشاشة قبل النوم</h4>
+          <ul>
+            <li><b>الشاشة تُبقيك يقظاً:</b> استخدامها قبل النوم يزيد اليقظة، فيصعب عليك أن تغفو.</li>
+            <li><b>القاعدة البسيطة:</b> أبعد الشاشات قبل النوم بساعة.</li>
+          </ul>
+          <h4>متى تطلب المساعدة؟</h4>
+          <ul>
+            <li>إذا كانت صعوبة النوم خفيفة ومدتها أقل من أسبوعين، فجرّب العناية بنفسك أولاً، وإن لم تتحسن أو ساءت فكلّم مختصاً.</li>
+            <li>إذا تغيّر نومك أو شهيتك تغيّراً واضحاً واستمر ذلك أسبوعين أو أكثر، فاطلب مساعدة مختص؛ ابدأ بالأخصائي الاجتماعي أو عيادة المدرسة.</li>
+          </ul>
+        </div>
+      </details>
     </div>
 
     <div id="pane-ad" role="tabpanel" aria-labelledby="tab-ad" hidden>
@@ -1148,12 +1183,16 @@ body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
         <p class="meta" style="margin-bottom:1rem">نصائح مركّزة لدعم طالب الصف الثاني عشر دون زيادة الضغط عليه.</p>
         <div class="adult-grid">
           <div>
-            <h3>لوليّ الأمر</h3>
+            <h3>لوليّ الأمر: خطوات عملية</h3>
             <ol>
+              <li><b>لاحظ الإشارات.</b><span>من علامات التوتر عند المراهق: صعوبة النوم أو النوم الزائد، والعصبية والغضب، والشكوى من الصداع أو آلام المعدة، والانسحاب من الناس والأنشطة، والقلق الزائد، والإرهاق وقلة الطاقة.</span></li>
               <li><b>الدفء والتواصل قبل السؤال عن الدرجات.</b><span>الدفء والتواصل والمتابعة من الممارسات الوالدية التي تحمي الصحة النفسية للأبناء.</span></li>
-              <li><b>احمِ نومه.</b><span>يحتاج المراهق من 14 إلى 17 سنة إلى النوم من 8 إلى 10 ساعات، ومن بلغ 18 سنة إلى 7–9 ساعات.</span></li>
-              <li><b>شجّعه على طلب المساعدة.</b><span>الوصمة والحرج من أكبر عوائق طلب المساعدة، وتشجيع المحيطين به من أكثر ما ييسّرها.</span></li>
-              <li><b>تعاون مع الأخصائي الاجتماعي.</b><span>من مهامه التواصل مع أولياء الأمور لمتابعة الطالب ورعايته.</span></li>
+              <li><b>احمِ نومه.</b><span>يحتاج المراهق من 14 إلى 17 سنة إلى النوم من 8 إلى 10 ساعات، ومن بلغ 18 سنة إلى 7–9 ساعات. واتفقا على إبعاد الشاشات قبل النوم بساعة؛ لأنها تزيد اليقظة وتصعّب النوم.</span></li>
+              <li><b>غيّر معه نظرته إلى التوتر.</b><span>ذكّره بأن خفقان القلب قبل الامتحان علامة على أن جسمه يستعد للأداء؛ فالطلاب الذين تعلّموا هذه النظرة كان أداؤهم أفضل.</span></li>
+              <li><b>شجّعه على طلب المساعدة.</b><span>الوصمة والحرج من أكبر عوائق طلب المساعدة، وتشجيع المحيطين به من أكثر ما ييسّرها. قل له إن طلب المساعدة قوة لا ضعف.</span></li>
+              <li><b>اعرف متى تستعين بمختص.</b><span>إذا كانت العلامات خفيفة وأقل من أسبوعين، فساعده على العناية بنفسه. وإذا استمرت أسبوعين أو أكثر، أو أثّرت في أكله ونومه وتركيزه بوضوح، فاطلب مساعدة مختص.</span></li>
+              <li><b>تعاون مع الأخصائي الاجتماعي.</b><span>من مهامه التواصل مع أولياء الأمور لمتابعة الطالب ورعايته، ويتعامل مع الحالات بسرية.</span></li>
+              <li><b>في الحالات العاجلة لا تنتظر.</b><span>إذا بدا ابنك عاجزاً عن احتمال الضغط، أو تحدّث عن إيذاء نفسه، فاتصل فوراً بالطوارئ <a class="tel-inline" href="tel:9999" dir="ltr">9999</a> أو بطوارئ الطب النفسي في مستشفى المسرة <a class="tel-inline" href="tel:24873268" dir="ltr">24873268</a>.</span></li>
             </ol>
           </div>
           <div>
@@ -1358,7 +1397,10 @@ body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
         <li id="ref-20"><span>وزارة التربية والتعليم، سلطنة عُمان (2010). <i>دليل عمل الأخصائي الاجتماعي في المدارس</i>. المديرية العامة للبرامج التعليمية، دائرة الأنشطة والتوعية الطلابية.</span></li>
         <li id="ref-21"><span>وزارة الصحة ووزارة التربية والتعليم، سلطنة عُمان (2024). <i>سياسة العمل التنظيمية للمرافق الصحية المدرسية بالمدارس الخاصة والمدارس الأجنبية</i>.</span></li>
         <li id="ref-22"><span>وزارة الصحة، سلطنة عُمان، المديرية العامة للمؤسسات الصحية الخاصة. <i>وثيقة حقوق المرضى ومسؤولياتهم بالعيادات والمراكز والمجمعات الصحية الخاصة</i>. إعداد: د. حمد بن سليمان العدوي.</span></li>
-        <li id="ref-23"><span>أرقام الطوارئ والدعم في سلطنة عُمان: جُمعت من الجهات الرسمية (2026)، ومنها إعلان هيئة الدفاع المدني والإسعاف تخصيصَ الرقم 9991 لطوارئها.</span></li>
+        <li id="ref-23"><span>أرقام الطوارئ والدعم في سلطنة عُمان: جُمعت من الجهات الرسمية (2026)، ومنها إعلان هيئة الدفاع المدني والإسعاف تخصيصَ الرقم 9991 لطوارئها. وأرقام مركز اتصال وزارة الصحة وطوارئ الطب النفسي في مستشفى المسرة من: UK Government, <i>Mental health support for British nationals in Oman</i> (updated October 2026).</span></li>
+<li id="ref-24" dir="ltr"><span>American Academy of Pediatrics (2023). <i>Screen time affecting sleep</i>. Center of Excellence on Social Media and Youth Mental Health (updated 18 October 2023).</span></li>
+<li id="ref-25" dir="ltr"><span>MedlinePlus, U.S. National Library of Medicine. <i>Help your teen cope with stress</i>. medlineplus.gov/ency/patientinstructions/000814.htm</span></li>
+<li id="ref-26" dir="ltr"><span>National Institute of Mental Health (2025). <i>My mental health: Do I need help?</i> (revised 2025).</span></li>
       </ol>
       </div>
     </details>
@@ -2143,6 +2185,26 @@ var r=store.get("rating");if(r>=1&&r<=7)rate(r);
       nav.scrollTo({left:left,behavior:document.documentElement.classList.contains("calm")?"auto":"smooth"});
     }).observe(nav,{subtree:true,attributes:true,attributeFilter:["aria-current"]});
   }
+})();
+</script>
+
+<script>
+/* إخفاء شريط الأقسام العلوي ما دامت بطاقات الأقسام ظاهرة */
+(function(){
+  var bar=document.querySelector(".chips"), menu=document.querySelector("#start .bento")||document.querySelector("#start");
+  if(!bar||!menu) return;
+  function upd(){
+    var r=menu.getBoundingClientRect(), vh=window.innerHeight||document.documentElement.clientHeight;
+    var visible=Math.max(0,Math.min(r.bottom,vh)-Math.max(r.top,0));
+    var on=visible>Math.min(r.height,vh)*0.25 || r.top>vh*0.1;
+    if(bar.contains(document.activeElement)) on=false;
+    bar.classList.toggle("menu-on",on);
+    bar.setAttribute("aria-hidden",on?"true":"false");
+    if(on){bar.querySelectorAll("a").forEach(function(a){a.tabIndex=-1})}else{bar.querySelectorAll("a").forEach(function(a){a.removeAttribute("tabindex")})}
+  }
+  window.addEventListener("scroll",upd,{passive:true}); window.addEventListener("resize",upd);
+  document.addEventListener("click",function(){setTimeout(upd,50);setTimeout(upd,500)});
+  upd();
 })();
 </script>
 </body>

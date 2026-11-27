@@ -918,6 +918,13 @@ body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
 .hero-logo{margin-top:1.4rem;width:104px;height:104px;border-radius:50%;background:#f2f1e8;display:grid;place-items:center;box-shadow:0 14px 34px -14px rgba(0,0,0,.4),0 0 0 6px rgba(242,241,232,.28)}
 .hero-logo img{width:70%;height:auto;margin-top:4px;display:block}
 .hero-logo+h1{margin-top:.8rem}
+
+/* إصلاحات المراجعة — 2026-11-27 */
+.tel-inline{font-weight:800;color:inherit;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;unicode-bidi:isolate}
+.calm-path{margin-top:1rem;border:1px solid var(--line);border-radius:16px;padding:.95rem 1.1rem;background:var(--surface)}
+.calm-path h5{font-size:.98rem;margin:0 0 .5rem;color:var(--navy-ink)}
+.calm-path ol{margin:0;padding-inline-start:1.2rem;display:grid;gap:.45rem;font-size:.93rem;line-height:1.8;color:var(--ink)}
+.calm-path b{color:var(--navy-ink)}
 </style>
 </head>
 <body>
@@ -1119,8 +1126,18 @@ body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
           <div class="lines" id="lines"></div>
 
           <h4 id="support-numbers">أرقام الطوارئ والدعم في سلطنة عُمان</h4>
-          <div class="alert"><b>إذا راودتك أفكار بإيذاء نفسك</b>، أو شعرت أنك لم تعد تحتمل، فتحدّث فوراً إلى شخص بالغ تثق به أو إلى الأخصائي في المدرسة، واتصل بأحد أرقام الطوارئ أدناه.</div>
+          <div class="alert"><b>إذا راودتك أفكار بإيذاء نفسك</b>، أو شعرت أنك لم تعد تحتمل، فاتصل فوراً بالطوارئ <a class="tel-inline" href="tel:9999" dir="ltr">9999</a>، أو بطوارئ الطب النفسي في مستشفى المسرة <a class="tel-inline" href="tel:24873268" dir="ltr">24873268</a>، وتحدّث إلى شخص بالغ تثق به أو إلى الأخصائي الاجتماعي في مدرستك.</div>
           <div class="nums" id="nums"></div>
+          <div class="calm-path">
+            <h5>ليس طارئاً لكنه مستمر؟ مسار الدعم خطوة بخطوة</h5>
+            <ol>
+              <li><b>الأخصائي الاجتماعي في مدرستك:</b> أقرب نقطة بداية، ويتعامل مع الحالات بسرية.</li>
+              <li><b>عيادة المدرسة أو ممرض الصحة المدرسية:</b> للأعراض الجسدية كالصداع واضطراب النوم والإرهاق.</li>
+              <li><b>المركز الصحي التابع لمنطقتك:</b> احجز موعداً مع الطبيب العام، وهو يحوّلك إلى مختص نفسي عند الحاجة.</li>
+              <li><b>مركز اتصال وزارة الصحة <a class="tel-inline" href="tel:1212" dir="ltr">1212</a>:</b> للاستفسار عن خدمات الصحة النفسية وأقرب جهة تقدّمها.</li>
+              <li><b>خط الإرشاد والاستشارات الأسرية <a class="tel-inline" href="tel:80077788" dir="ltr">80077788</a>:</b> وزارة التنمية الاجتماعية، للضغوط الأسرية.</li>
+            </ol>
+          </div>
         </div>
       </details>
     </div>
@@ -1378,7 +1395,7 @@ body{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
       <button type="button" class="sos-x" id="sosClose" aria-label="إغلاق">✕</button>
     </div>
     <div class="sos-body" id="sosList"></div>
-    <p class="sos-foot">إذا راودتك أفكار بإيذاء نفسك، فاتصل فوراً، وتحدّث إلى شخص بالغ تثق به.</p>
+    <p class="sos-foot">إذا راودتك أفكار بإيذاء نفسك، فاتصل فوراً بالطوارئ <a class="tel-inline" href="tel:9999" dir="ltr">9999</a>، أو بطوارئ الطب النفسي في مستشفى المسرة <a class="tel-inline" href="tel:24873268" dir="ltr">24873268</a>، وتحدّث إلى شخص بالغ تثق به.</p>
   </div>
   <button type="button" class="sos-fab" id="sosFab" aria-expanded="false" aria-controls="sosPop" aria-label="أرقام الطوارئ والدعم"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>طوارئ</span></button>
 </div>
